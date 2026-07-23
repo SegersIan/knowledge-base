@@ -7,6 +7,24 @@ tags: ["AI", "Architecture"]
 
 # AI & Architecture
 
+## Solution Paradigm Decision Tree
+
+> Purpose: route a given decision step to the cheapest paradigm that actually solves it. Bias is deliberately toward the lower-cost, lower-autonomy answer; escalation must be argued for, not assumed.
+### Rules
+
+#### Rule 1 — The unit of analysis is a decision step, not a system. 
+"Claims triage" is not a tree input. "Determine whether the submitted document is an FNOL, a repair estimate, or correspondence" is. A decision step has a nameable input, a nameable output, and a stateable criterion for correct. If you cannot state all three, you are not ready to enter the tree.
+
+#### Rule 2 — The output is a decomposition, not a label.
+ A realistic system exits the tree five or six times with five or six different answers. If your system came out with one label, you didn't decompose it.
+
+#### Rule 3 — Run gates in order. Do not skip ahead. 
+The gates are ordered by cost. Skipping to Gate 4 because the request said "AI" is the single most common failure of this tree.
+
+#### Rule 4 — Composition is a first-class output. 
+When you're done, you have a map of steps → paradigms, plus the glue. The glue is almost always deterministic code, and it is where most of the actual engineering lives.
+
+### The Tree
 DECISION STEP
 │
 ├─ GATE 0 ── Should this step exist at all?
