@@ -25,6 +25,7 @@ The gates are ordered by cost. Skipping to Gate 4 because the request said "AI" 
 When you're done, you have a map of steps → paradigms, plus the glue. The glue is almost always deterministic code, and it is where most of the actual engineering lives.
 
 ### The Tree
+```
 DECISION STEP
 │
 ├─ GATE 0 ── Should this step exist at all?
@@ -55,3 +56,4 @@ DECISION STEP
              ├─ R2 bounded workflow        — many calls, YOU wrote the sequence.
              ├─ R3 constrained agent       — model picks order, fixed toolset, capped.
              └─ R4 autonomous agent        — open objective, open toolset, long horizon.
+```
