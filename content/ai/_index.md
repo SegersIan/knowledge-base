@@ -8,6 +8,18 @@ tags: ["AI"]
 
 ## Certifications
 
+
+### Personal Path
+
+1. Intermediate - tech - https://learn.microsoft.com/en-gb/credentials/certifications/azure-ai-apps-and-agents-developer-associate/?
+2. Intermediate - business - https://learn.microsoft.com/en-gb/credentials/certifications/ai-transformation-leader/ (consider to drop, business solution goes much deeper in exactly this domain)
+3. Expert (pick one?)
+    3.1. Tech - https://learn.microsoft.com/en-us/credentials/certifications/multi-agent-ai-solutions-expert/
+    3.2. Business Solutions - https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/
+
+
+### Options
+
 * **Technical**
     * https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification
     * https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
@@ -21,4 +33,6 @@ tags: ["AI"]
 * **Busines**
     * https://learn.microsoft.com/en-gb/credentials/certifications/ai-business-professional
     * https://learn.microsoft.com/en-gb/credentials/certifications/ai-transformation-leader/
+
+
 
