@@ -265,6 +265,7 @@ title: "OSINT"
 * [raebaker.net/resources](https://www.raebaker.net/resources)
 * [PIPL](https://pipl.com/)
 * [https://whatsmyname.app/](https://whatsmyname.app/)
+* [UserSearch](https://usersearch.com/) (freemium) — Username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 * [@nixintel](https://x.com/nixintel?lang=en)
 * [Sherlock Github](https://github.com/sherlock-project/sherlock)
 * [https://epieos.com/](https://epieos.com/)
